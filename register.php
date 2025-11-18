@@ -59,5 +59,6 @@
 
 
   </div>
+<script src="/assets/js/story5.js"></script>
 </body>
 </html>

@@ -33,6 +33,7 @@
         <option value="4x4">4x4</option>
         <option value="5x5">5x5</option>
         <option value="6x6">6x6</option>
+        <option value="100x100">100x100</option>
       </select>
 
       <select name="Theme" id="menu2">
@@ -96,6 +97,7 @@
 
   <?php include $_SERVER['DOCUMENT_ROOT'] . '/ProjetFlash/partials/footer.php'; ?>
   <script src="../assets/js/game.js">
+  <script src="../assets/js/story4.js">
         function openForm() {
       document.getElementById("myForm").style.display = "block";
     }
